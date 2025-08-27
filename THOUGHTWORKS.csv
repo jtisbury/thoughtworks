@@ -1,20 +1,20 @@
-﻿Name,quadrant,ring,isnew,Description,Notes
-Edge Computing,Techniques,Assess,TRUE,TBD,Expand on the context of Edge Computing in the context of Consumer apps and device
-AI on Edge,Techniques,Trial,FALSE,"Smaller LLMs and AI models running locally improve responsiveness, privacy, and uptime independent of network conditions.",
-5G Network Slicing,Techniques,Assess,TRUE,"5G’s network slicing allows mobile apps to allocate dedicated network resources for specific IoT devices, ensuring ultra-low latency and high reliability for critical applications like remote machinery control or healthcare monitoring.",
-Multimodal UI/UX for Device Control,Techniques,Trial,TRUE,"Multimodal interfaces combining voice, touch, and AR interactions are becoming standard for controlling physical devices. For instance, voice-driven commands via Siri or Google Gemini enhance hands-free control of smart appliances.",
-Beacon (BLE),Techniques,Assess,FALSE,"Enables hyper-local, proximity-aware interactions—excellent for retail, location-based services, or indoor navigation.",Legal ramifications in some regions?
-Blockchain security,Techniques,Assess,TRUE,"Can ensure tamper-proof, transparent interactions—useful for secure device authentication and transaction logging.",Maybe give examples of how it would be used?
-Sentry,Platform,Assess,TRUE,"Enhanced dev tooling for performance, app size, and code-health diagnostics.",I already suggested using Sentry some time ago.
-Low-Code / No-Code,Platform,Trial,TRUE,"These platforms enable rapid prototyping and deployment of IoT-connected apps with drag-and-drop interfaces, empowering non-technical teams to contribute. They’re ideal for MVPs or quick iterations in IoT ecosystems.",Consider for HUTs or prototyping.  Can we extend existing Apps?
-UEM,Platform,Assess,TRUE,"Base44, Mendix, Bubble",
-5G RedCap,Platform,Assess,TRUE,"Provides centralized management and security across mobile, wearable, and IoT endpoints—crucial for enterprise contexts.",
-eSIM,Tools,Assess,FALSE,"RedCap offers power-efficient, low-bandwidth cellular connectivity—perfect for cost-effective and battery-conscious device integration.",Already assessed in Mercury?
-Neuromorphic Edge,Techniques,Assess,TRUE,Offers flexibility for global deployments—remote provisioning and seamless carrier switching are essential for connected mobile-device fleets.,
-Quantum-Secured IoT,,,TRUE,"For highly sensitive or power-constrained applications—quantum encryption offers future-proof security; neuromorphic chips bring efficient, context-aware edge intelligence.",
-Flutter,Tools,Adopt,FALSE,"Flutter’s single codebase enables rapid development of high-performance apps for iOS, Android, and web, with native-like performance for IoT device control. Its hot reload and rich widget library streamline UI development for complex device interactions.",
-Codemagic for CI/CD,Tools,Assess,TRUE,"Codemagic is a cloud-based CI/CD platform tailored for Flutter apps, automating builds, testing, and deployment for apps interfacing with physical devices. It integrates with GitHub, Bitbucket, and GitLab, streamlining updates for IoT apps.",I think it is already adopted by Engineering CoPs
-TensorFlow Lite and ML Kit for On-Device AI,Tools,Adopt,FALSE,"These lightweight AI frameworks enable on-device machine learning for mobile apps, reducing latency and enhancing privacy for IoT device interactions.",Innovation R&D Team
-AWS IoT Core,Platform,,FALSE,"AWS IoT Core provides a robust platform for managing millions of connected devices, offering secure communication, data processing, and integration with mobile apps.",Maybe break down into other AWS IOT services that should be considered.
-Twinr,Platform,Assess,TRUE,"Twinr enables businesses to convert existing web-based IoT platforms into mobile apps without coding, integrating AI, analytics, and payment systems seamlessly.","Discuss with Yves, is this viable for PMI based upon web content?"
-Wearable Integration,Techniques,Assess,TRUE,"With over 1.1 billion connected wearables globally, ensure your apps support watchOS and Wear OS for seamless device interaction.",Could any integration happen between watch sensors and IQOS for measuring health indicators?
+name,ring,quadrant,isnew,status,Description
+Edge Computing,Assess,Techniques,TRUE,movedin,TBD
+AI on Edge,Trial,Techniques,FALSE,nochange,"Smaller LLMs and AI models running locally improve responsiveness, privacy, and uptime independent of network conditions."
+5G Network Slicing,Assess,Techniques,TRUE,new,"5G’s network slicing allows mobile apps to allocate dedicated network resources for specific IoT devices, ensuring ultra-low latency and high reliability for critical applications like remote machinery control or healthcare monitoring."
+Multimodal UI/UX for Device Control,Trial,Techniques,TRUE,new,"Multimodal interfaces combining voice, touch, and AR interactions are becoming standard for controlling physical devices. For instance, voice-driven commands via Siri or Google Gemini enhance hands-free control of smart appliances."
+Beacon (BLE),hold,Techniques,FALSE,nochange,"Enables hyper-local, proximity-aware interactions—excellent for retail, location-based services, or indoor navigation."
+Blockchain security,Assess,Techniques,TRUE,nochange,"Can ensure tamper-proof, transparent interactions—useful for secure device authentication and transaction logging."
+Sentry,Assess,Platform,TRUE,new,"Enhanced dev tooling for performance, app size, and code-health diagnostics."
+Low-Code / No-Code,Trial,Platform,TRUE,new,"These platforms enable rapid prototyping and deployment of IoT-connected apps with drag-and-drop interfaces, empowering non-technical teams to contribute. They’re ideal for MVPs or quick iterations in IoT ecosystems."
+UEM,Assess,Platform,TRUE,new,"Base44, Mendix, Bubble"
+5G RedCap,Assess,Platform,TRUE,new,"Provides centralized management and security across mobile, wearable, and IoT endpoints—crucial for enterprise contexts."
+eSIM,Assess,Tools,FALSE,nochange,"RedCap offers power-efficient, low-bandwidth cellular connectivity—perfect for cost-effective and battery-conscious device integration."
+Neuromorphic Edge,Assess,Techniques,TRUE,new,Offers flexibility for global deployments—remote provisioning and seamless carrier switching are essential for connected mobile-device fleets.
+Quantum-Secured IoT,,,TRUE,new,"For highly sensitive or power-constrained applications—quantum encryption offers future-proof security; neuromorphic chips bring efficient, context-aware edge intelligence."
+Flutter,Adopt,Tools,FALSE,movedin,"Flutter’s single codebase enables rapid development of high-performance apps for iOS, Android, and web, with native-like performance for IoT device control. Its hot reload and rich widget library streamline UI development for complex device interactions."
+Codemagic for CI/CD,Assess,Tools,TRUE,new,"Codemagic is a cloud-based CI/CD platform tailored for Flutter apps, automating builds, testing, and deployment for apps interfacing with physical devices. It integrates with GitHub, Bitbucket, and GitLab, streamlining updates for IoT apps."
+TensorFlow Lite and ML Kit for On-Device AI,Adopt,Tools,FALSE,new,"These lightweight AI frameworks enable on-device machine learning for mobile apps, reducing latency and enhancing privacy for IoT device interactions."
+AWS IoT Core,,Platform,FALSE,movedin,"AWS IoT Core provides a robust platform for managing millions of connected devices, offering secure communication, data processing, and integration with mobile apps."
+Twinr,Assess,Platform,TRUE,new,"Twinr enables businesses to convert existing web-based IoT platforms into mobile apps without coding, integrating AI, analytics, and payment systems seamlessly."
+Wearable Integration,Assess,Techniques,TRUE,nochange,"With over 1.1 billion connected wearables globally, ensure your apps support watchOS and Wear OS for seamless device interaction."
